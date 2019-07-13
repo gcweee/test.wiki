@@ -3,7 +3,7 @@
 **加粗**  
 *倾斜*  
 ***倾斜加粗***  
-==标记文本==
+==标记文本==  
 ~~删除线~~  
 >这是引用的内容  
 #### 二、排序及区域划分    
@@ -33,7 +33,7 @@ Size：规定文本的尺寸大小。可能的值：从 1 到 7 的数字。浏�
 #### 五、背景色  
 Markdown本身不支持背景色设置，需要采用内置html的方式实现：借助 table, tr, td 等表格标签的 bgcolor 属性来实现背景色的功能。举例如下：  
 <table><tr><td bgcolor=orange>背景色是：orange</td></tr></table>  
-<table><tr><td bgcolor=orange>背景为橙色</td></tr></table>
+< table >< tr >< td bgcolor=orange >背景为橙色< /td >< /tr >< /table >
 
 #### 六、表格
 表头|表头|表头
